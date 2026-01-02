@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "68533053878",
+    "firebase_url": "https://cafefinder-9eb13-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "cafefinder-9eb13",
+    "storage_bucket": "cafefinder-9eb13.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68533053878:android:6f5fd9c6e6b74f867d3917",
+        "android_client_info": {
+          "package_name": "com.projek.cafefinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvqCpa8HypRgD9sLGPPJh2PqlMgiUlSOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
